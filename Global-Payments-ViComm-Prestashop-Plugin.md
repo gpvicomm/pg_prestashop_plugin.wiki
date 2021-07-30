@@ -36,6 +36,7 @@ You can download the current stable release from: https://github.com/gpvicomm/pg
 - The **Standard Refund** can be interpreted as a partial refund on Global Payments ViComm side, a success refund operation depends on the configured payment network accepting partial refunds.
 ### 4.2. Webhook
 The Global Payments ViComm Prestashop plugin has an internal webhook in order to keep updated the transactions statuses between Prestashop and Global Payments ViComm. You need to follow the next steps to configure the webhook:
+
 1. Login into the Prestashop Back-office.
 2. Navigate to Advance Parameters -> Web Services menu options to open the Web Services page.
 3. It will redirect to the Web Services page having the listing of available Webservices, and the configuration form to configure the service.
