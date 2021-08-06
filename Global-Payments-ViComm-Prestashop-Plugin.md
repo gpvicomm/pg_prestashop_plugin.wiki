@@ -14,7 +14,7 @@ Prestashop is an e-commerce solution, it's developed on PHP. Now the last stable
 - Install Guide: https://www.prestashop.com/en/blog/how-to-install-prestashop
 
 ## 2. Git Repository
-You can download the current stable release from: https://github.com/gpvicomm/pg_prestashop_plugin/releases
+You can download the current stable release from: [https://github.com/gpvicomm/pg_prestashop_plugin/releases](https://github.com/gpvicomm/pg_prestashop_plugin/releases)
 
 ## 3. Plugin Installation on Prestashop
 1. First, we need to download the current stable release of Global Payments ViComm Prestashop plugin from the previous step.
