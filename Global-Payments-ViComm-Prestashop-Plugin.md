@@ -35,8 +35,11 @@ Puede descargar la versión estable actual desde: [https://github.com/gpvicomm/p
 - El **Reembolso estándar** se puede interpretar como un reembolso parcial por parte de Global Payments ViComm, el éxito de la operación depende de que la red de pago configurada acepte reembolsos parciales.
 ### 4.2. Webhook
 El Plugin de Global Payments ViComm tiene un webhook interno para mantener actualizados los estados de las transacciones entre Prestashop y Global Payments ViComm. Debe seguir los siguientes pasos para configurar el webhook:
+
 1. Inicie sesión en el Back-office de Prestashop.
+
 2. Vaya a Parámetros avanzados -> Opciones del menú Servicios web para abrir la página Servicios web.
+
 3. Redirigirá a la página de Servicios Web que tiene la lista de servicios Web disponibles y el formulario de configuración para configurar el servicio.
 4. Necesitamos habilitar el campo llamado **Habilitar el servicio web Prestashop**.
 5. Haga clic en el botón **Guardar**.
